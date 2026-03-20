@@ -1,0 +1,3 @@
+DB_URL=jdbc:mysql://localhost:3306/todolist
+DB_USER= aqui escribes el user de la DDBB, posiblemente sea root
+DB_PASSWORD= aqui escribes la contraseña
